@@ -1,0 +1,27 @@
+Bagian Head
+Di awal kode, ada bagian <head> yang isinya semua pengaturan dasar halaman web. Beberapa hal penting di sini:
+Meta charset dan viewport → supaya teks bisa tampil dengan benar (UTF-8) dan halaman otomatis menyesuaikan layar di perangkat mobile maupun desktop.
+Title → judul tab browser ditulis Profile Instagram.
+CDN library → halaman ini pakai beberapa pustaka eksternal:
+Font Awesome untuk menampilkan ikon-ikon media sosial.
+Bootstrap buat styling dan layout bawaan yang responsif.
+Tailwind CSS untuk tambahan class styling yang lebih fleksibel.
+File style.css → dipakai kalau ada style kustom yang nggak tersedia dari Bootstrap maupun Tailwind.
+Bagian Body
+Bagian ini membentuk tampilan utama halaman.
+Sidebar
+Di sebelah kiri ada sidebar yang berwarna hitam dengan teks putih. Sidebar ini sengaja dibuat hanya muncul kalau layar cukup lebar (pakai class d-none d-md-block). Isinya antara lain:
+Logo Instagram di bagian atas.
+Menu navigasi seperti Home, Search, Explore, dan menu lain yang biasanya ada di aplikasi Instagram.
+Sidebar ini berfungsi sebagai navigasi utama pengguna.
+Bagian Profil
+Setelah sidebar, ada konten utama yang menampilkan profil pengguna Instagram. Isinya meliputi:
+Foto profil bulat.
+Username atau nama akun.
+Beberapa informasi statistik seperti jumlah postingan, jumlah followers, dan jumlah following.
+Bisa juga ada tombol aksi, misalnya untuk mengedit profil atau pengaturan lain.
+Tampilan profil ini dibuat agar mirip seperti yang biasa kita lihat di aplikasi Instagram.
+Grid Postingan
+Di bawah informasi profil ada deretan postingan berbentuk grid. Grid ini diatur menggunakan Bootstrap supaya tampilannya rapih dan otomatis menyesuaikan ukuran layar. Kontennya biasanya berupa gambar atau video, disusun tiga kolom seperti feed Instagram pada umumnya.
+Script Tambahan
+Di bagian bawah kode, ada script dari Bootstrap yang dipakai untuk interaksi (seperti modal, dropdown, atau navigasi). Selain itu, ada juga Tailwind yang membantu menambahkan style tambahan. Karena nggak ada JavaScript buatan sendiri, halaman ini lebih fokus ke tampilan, bukan ke fungsi interaktif.
